@@ -21,8 +21,8 @@
 ## 🚀 About Me
 
 - 🎓 **Education:** MCA @ SGSITS, Indore *(2027)* · B.Sc. Computer Science @ Medicaps University
-- 💼 **Status:** Completed my **SWE Internship at Ideactra Technologies** (Aug 2026) — **open to SWE / Full Stack roles** 🟢
-- 🧠 **Exploring:** Agentic AI — LangChain, CrewAI, LLaMA (Groq)
+- 💼 **Status:** Completed my **SWE Internship at Ideactra Technologies** (Aug 2026), **open to SWE / Full Stack roles** 🟢
+- 🧠 **Exploring:** Agentic AI (LangChain, CrewAI, LLaMA via Groq)
 - ⚡ **Grind:** 100+ day streak on LeetCode (Python · DSA)
 - 📫 **Reach me:** [ayushsupath1829@gmail.com](mailto:ayushsupath1829@gmail.com)
 
@@ -48,14 +48,28 @@
 
 ## 💼 Experience
 
-**🔹 Software Engineer Intern** — *Ideactra Technologies* · Completed Aug 2026
-> Built features for **IdeactraConnect**, a LinkedIn-style social platform — video uploads in dashboard posts, profile/cover photo upload via **Azure Blob Storage**, and Events in Quick Access. *(React + Vite · FastAPI · GitLab MRs)*
+### Software Engineer Intern · Ideactra Technologies
+*Completed Aug 2026*
 
-**🔹 Full Stack Development Trainer** — *Angel Wallah*
-> Trained students on full stack web development fundamentals.
+Worked on **IdeactraConnect**, a LinkedIn-style social platform.
 
-**🔹 Machine Learning Intern** — *Skillbit Technologies*
-> Built an **Iris Flower Classifier (~93% accuracy)** and a **Spam Email Classifier (~98% accuracy)**.
+- Built video uploads for dashboard posts
+- Added profile and cover photo upload using **Azure Blob Storage**
+- Developed the Events section in Quick Access
+- Shipped through GitLab merge requests with code review
+
+`React + Vite` · `FastAPI` · `Azure Blob Storage` · `GitLab`
+
+### Full Stack Development Trainer · Angel Wallah
+
+- Taught full stack web development fundamentals to students
+
+### Machine Learning Intern · Skillbit Technologies
+
+- Built an **Iris Flower Classifier** (~93% accuracy)
+- Built a **Spam Email Classifier** (~98% accuracy)
+
+`Python` · `Scikit-Learn`
 
 ---
 
@@ -65,7 +79,6 @@
 |---------|--------------|-------|
 | 📄 **[Smart Resume Builder](https://github.com/ayushsupath/smart-resume-builder)** | AI-powered resume builder with real-time ATS scoring | React · Node.js · MySQL · Groq / LLaMA 3.3 |
 | ☕ **[CodeJamm](https://github.com/ayushsupath/codejamm)** | Browser-based Java learning platform with an integrated Monaco online compiler | Java · Spring Boot · MySQL |
-| 💰 **ArthMitra** | Multi-agent agentic AI system for financial literacy — built at **Nomura KakushIN Hackathon** (Team Alpha) | Python · Agentic AI |
 
 ---
 
@@ -85,5 +98,5 @@
 ---
 
 <div align="center">
-  <i>⭐ "Code. Build. Ship. Repeat." — Thanks for visiting!</i>
+  <i>⭐ "Code. Build. Ship. Repeat." Thanks for visiting!</i>
 </div>
