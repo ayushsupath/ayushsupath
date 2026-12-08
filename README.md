@@ -21,8 +21,7 @@
 ## 🚀 About Me
 
 - 🎓 **Education:** MCA @ SGSITS, Indore *(2027)* · B.Sc. Computer Science @ Medicaps University
-- 💼 **Now:** Freelance Full Stack Developer at **aTitan, Inc.**, rebuilding their website in Next.js
-- ✅ **Before:** SWE Internship at **Ideactra Technologies** (completed Aug 2026)
+- 💼 **Experience:** SWE Internship at **Ideactra Technologies** (completed Aug 2026)
 - 🟢 **Status:** Open to SWE / Full Stack roles
 - 🧠 **Exploring:** Agentic AI (LangChain, CrewAI, LLaMA via Groq)
 - ⚡ **Grind:** 100+ day streak on LeetCode (Python · DSA)
@@ -50,18 +49,6 @@
 
 ## 💼 Experience
 
-### Freelance Full Stack Developer · aTitan, Inc.
-*2026 – Present*
-
-Rebuilding the company website for a hardware and audio technology startup (Auracast products).
-
-- Building the site in **Next.js** and **Tailwind CSS**, matching the Figma design at desktop and mobile
-- Content-driven page and section components, so new pages reuse the same building blocks
-- Handling responsive layouts, hover and interaction states, and image delivery from the company CDN
-- Working through GitHub pull requests with the CTO reviewing, alongside the founder's QA feedback
-
-`Next.js` · `TypeScript` · `Tailwind CSS` · `Figma` · `GitHub`
-
 ### Software Engineer Intern · Ideactra Technologies
 *Completed Aug 2026*
 
@@ -84,7 +71,6 @@ Worked on **IdeactraConnect**, a LinkedIn-style social platform.
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| 🌐 **aTitan Website** | Production company website rebuilt from Figma, content-driven and responsive | Next.js · TypeScript · Tailwind CSS |
 | 📄 **[Smart Resume Builder](https://github.com/ayushsupath/smart-resume-builder)** | AI-powered resume builder with real-time ATS scoring | React · Node.js · MySQL · Groq / LLaMA 3.3 |
 | ☕ **[CodeJamm](https://github.com/ayushsupath/codejamm)** | Browser-based Java learning platform with an integrated Monaco online compiler | Java · Spring Boot · MySQL |
 
