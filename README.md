@@ -21,7 +21,9 @@
 ## 🚀 About Me
 
 - 🎓 **Education:** MCA @ SGSITS, Indore *(2027)* · B.Sc. Computer Science @ Medicaps University
-- 💼 **Status:** Completed my **SWE Internship at Ideactra Technologies** (Aug 2026), **open to SWE / Full Stack roles** 🟢
+- 💼 **Now:** Freelance Full Stack Developer at **aTitan, Inc.**, rebuilding their website in Next.js
+- ✅ **Before:** SWE Internship at **Ideactra Technologies** (completed Aug 2026)
+- 🟢 **Status:** Open to SWE / Full Stack roles
 - 🧠 **Exploring:** Agentic AI (LangChain, CrewAI, LLaMA via Groq)
 - ⚡ **Grind:** 100+ day streak on LeetCode (Python · DSA)
 - 📫 **Reach me:** [ayushsupath1829@gmail.com](mailto:ayushsupath1829@gmail.com)
@@ -33,7 +35,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,html,css&perline=8" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python,java,spring&perline=8" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,azure,vercel,git,gitlab,github&perline=8" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,azure,vercel,git,gitlab,github,figma&perline=9" />
 </p>
 
 | Area | Stack |
@@ -42,11 +44,23 @@
 | **Backend** | FastAPI · SQLAlchemy · Node.js · Express · Spring Boot |
 | **Data & AI** | Python · Pandas · NumPy · Scikit-Learn · LangChain · CrewAI · Groq / LLaMA 3.3 |
 | **Databases** | PostgreSQL · MySQL · MongoDB |
-| **Cloud & Tools** | Azure Blob Storage · Vercel · Render · Railway · Git · GitLab |
+| **Cloud & Tools** | Azure Blob Storage · Vercel · Render · Railway · Git · GitHub · GitLab · Figma |
 
 ---
 
 ## 💼 Experience
+
+### Freelance Full Stack Developer · aTitan, Inc.
+*2026 – Present*
+
+Rebuilding the company website for a hardware and audio technology startup (Auracast products).
+
+- Building the site in **Next.js** and **Tailwind CSS**, matching the Figma design at desktop and mobile
+- Content-driven page and section components, so new pages reuse the same building blocks
+- Handling responsive layouts, hover and interaction states, and image delivery from the company CDN
+- Working through GitHub pull requests with the CTO reviewing, alongside the founder's QA feedback
+
+`Next.js` · `TypeScript` · `Tailwind CSS` · `Figma` · `GitHub`
 
 ### Software Engineer Intern · Ideactra Technologies
 *Completed Aug 2026*
@@ -64,19 +78,13 @@ Worked on **IdeactraConnect**, a LinkedIn-style social platform.
 
 - Taught full stack web development fundamentals to students
 
-### Machine Learning Intern · Skillbit Technologies
-
-- Built an **Iris Flower Classifier** (~93% accuracy)
-- Built a **Spam Email Classifier** (~98% accuracy)
-
-`Python` · `Scikit-Learn`
-
 ---
 
 ## 📌 Featured Builds
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
+| 🌐 **aTitan Website** | Production company website rebuilt from Figma, content-driven and responsive | Next.js · TypeScript · Tailwind CSS |
 | 📄 **[Smart Resume Builder](https://github.com/ayushsupath/smart-resume-builder)** | AI-powered resume builder with real-time ATS scoring | React · Node.js · MySQL · Groq / LLaMA 3.3 |
 | ☕ **[CodeJamm](https://github.com/ayushsupath/codejamm)** | Browser-based Java learning platform with an integrated Monaco online compiler | Java · Spring Boot · MySQL |
 
