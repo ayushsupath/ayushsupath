@@ -21,9 +21,9 @@
 ## 🚀 About Me
 
 - 🎓 **Education:** MCA @ SGSITS, Indore *(2027)* · B.Sc. Computer Science @ Medicaps University
-- 💼 **Experience:** SWE Internship at **Ideactra Technologies** (completed Aug 2026)
-- 🟢 **Status:** Open to SWE / Full Stack roles
-- 🧠 **Exploring:** Agentic AI (LangChain, CrewAI, LLaMA via Groq)
+- 💼 **Experience:** SWE Internship at **Ideactra Technologies** 
+- 🟢 **Status:** Open to SWE / Full Stack roles / AI Engineer / Machine Learning Engineer
+- 🧠 **Exploring:** Machine Learning, Deep Learning, Agentic Ai, NLP, JEV, LLM
 - ⚡ **Grind:** 100+ day streak on LeetCode (Python · DSA)
 - 📫 **Reach me:** [ayushsupath1829@gmail.com](mailto:ayushsupath1829@gmail.com)
 
