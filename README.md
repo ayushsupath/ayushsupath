@@ -50,7 +50,7 @@
 ## 💼 Experience
 
 ### Software Engineer Intern · Ideactra Technologies
-*Completed Aug 2026*
+*July 2026 - Aug 2026*
 
 Worked on **IdeactraConnect**, a LinkedIn-style social platform.
 
