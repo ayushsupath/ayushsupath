@@ -1,46 +1,52 @@
 # Ayush Supath
 
-**I build full-stack web apps and AI systems — turning rough ideas into things that actually ship.**
+**Full-stack developer building web apps and AI-powered tools with React, FastAPI, Node.js and Spring Boot.**
+
+Open to Software Engineer, Full Stack and AI Engineering roles (full-time or internship).
 
 [LinkedIn](https://www.linkedin.com/in/ayushsupath/) &nbsp;/&nbsp; [Portfolio](https://portfolio-rust-eta-76.vercel.app/) &nbsp;/&nbsp; [LeetCode](https://leetcode.com/u/AyushSupath/) &nbsp;/&nbsp; [Email](mailto:ayushsupath1829@gmail.com)
 
 ---
 
-### Now
-
-**Frontend Developer (Freelance) @ a✱Titan**  
-Translating Figma designs into responsive, production-ready components for a Next.js web app.
-
-*MCA in Computer Science @ SGSITS, Indore ('27) · B.Sc. Computer Science @ Medi-Caps University*
-
----
-
-### Previously
-
-* **Software Engineer Intern @ Ideactra Technologies** *(Jul – Aug 2026)*  
-  Built video uploads, Azure Blob Storage integration, and the Events module for *IdeactraConnect* using React, FastAPI, and SQLAlchemy.
-* **Full Stack Development Trainer @ Angel Wallah**  
-  Taught full-stack fundamentals and mentored students across React, Node.js, Express, MongoDB, and MySQL.
-
----
-
 ### Selected Work
 
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| **[Smart Resume Builder](https://github.com/ayushsupath/smart-resume-builder)** | AI resume builder with real-time ATS scoring, analysis, and auth | React · Node.js · MySQL · Groq / LLaMA 3.3 |
-| **[CodeJamm](https://github.com/ayushsupath/codejamm)** | Browser-based Java platform with a Monaco compiler & 100+ problems | Java · Spring Boot · MySQL |
+**[Smart Resume Builder](https://github.com/ayushsupath/smart-resume-builder)** &nbsp;·&nbsp; [Live demo](https://smart-resume-builder-ecru.vercel.app/)  
+AI resume builder with live preview, ATS scoring, AI rewrite suggestions, and email OTP login.  
+`React` `Node.js` `Express` `MySQL` `Groq / LLaMA 3.3`
+
+**[CodeJamm](https://github.com/ayushsupath/codejamm)** &nbsp;·&nbsp; [Live demo](https://codejamm.netlify.app/)  
+Java learning platform with 88 categorized programs and an in-browser editor that compiles and runs Java. Built in a team of three.  
+`Java 17` `Spring Boot` `MySQL` `JavaScript` `Monaco Editor` `Docker`
+
+---
+
+### Experience
+
+**Frontend Developer (Freelance), aTitan**  
+Translating Figma designs into responsive, production-ready components for a Next.js web app.
+
+**Software Engineer Intern, Ideactra Technologies** · Jul – Aug 2026  
+Built video uploads, Azure Blob Storage integration, and the Events module for *IdeactraConnect* using React, FastAPI, and SQLAlchemy.
+
+**Full Stack Development Trainer, Angel Wallah**  
+Taught full-stack fundamentals and mentored students across React, Node.js, Express, MongoDB, and MySQL.
 
 ---
 
 ### Stack
 
-`Python` · `Java` · `TypeScript` · `JavaScript` · `SQL`  
-`React` · `Next.js` · `Tailwind` · `FastAPI` · `Node.js` · `Spring Boot`  
-`LangChain` · `LangGraph` · `CrewAI` · `Scikit-Learn` · `Groq / LLaMA 3.3`  
-`PostgreSQL` · `MySQL` · `MongoDB` · `Azure Blob Storage` · `Vercel` · `Render`
+| | |
+| :--- | :--- |
+| **Languages** | Python · Java · TypeScript · JavaScript · SQL |
+| **Frontend** | React · Next.js · Tailwind CSS |
+| **Backend** | FastAPI · Node.js · Express · Spring Boot · SQLAlchemy |
+| **AI / ML** | LangChain · LangGraph · CrewAI · Groq / LLaMA 3.3 · scikit-learn |
+| **Data & Cloud** | PostgreSQL · MySQL · MongoDB · Azure Blob Storage · Docker · Vercel · Render |
 
 ---
 
-> 100+ day streak on LeetCode. Always down to talk systems, AI agents, or hard bugs.  
-> **Open to Software Engineer, Full Stack & AI Engineering roles.**
+### Education
+
+**MCA**, SGSITS Indore (2027) &nbsp;·&nbsp; **B.Sc. Computer Science**, Medi-Caps University
+
+100+ day streak on [LeetCode](https://leetcode.com/u/AyushSupath/). Always up for talking systems, AI agents, or hard bugs.
