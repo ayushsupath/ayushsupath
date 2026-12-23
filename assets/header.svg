@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Ayush Supath, full-stack and AI developer">
+<title>Ayush Supath, full-stack and AI developer</title>
+<rect width="860" height="250" rx="14" fill="#12233a"/>
+<style>.p{animation:m 4s linear infinite}.b{animation-delay:-2s}.a{offset-path:path("M560 125H632C660 125 650 71 690 71")}.c{offset-path:path("M560 125H632C660 125 650 179 690 179")}@keyframes m{0%{offset-distance:0%;opacity:0}12%{opacity:1}88%{opacity:1}100%{offset-distance:100%;opacity:0}}@media(prefers-reduced-motion:reduce){.p{animation:none;offset-distance:50%}}</style>
+<text x="44" y="121" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#f2f6fb">Ayush Supath</text>
+<text x="47" y="166" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" fill="#ffb454">Full-stack and AI developer</text>
+<g fill="none" stroke="#3a5679" stroke-width="2">
+<path d="M560 125H632C660 125 650 71 690 71"/>
+<path d="M632 125C660 125 650 179 690 179"/>
+</g>
+<circle class="p a" r="5" fill="#ffb454"/>
+<circle class="p c b" r="5" fill="#6fd3c1"/>
+<rect x="484" y="102" width="76" height="46" rx="9" fill="#1b3150" stroke="#3a5679" stroke-width="1.5"/>
+<text x="522.0" y="131" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="17" fill="#f2f6fb">UI</text>
+<rect x="594" y="102" width="76" height="46" rx="9" fill="#1b3150" stroke="#3a5679" stroke-width="1.5"/>
+<text x="632.0" y="131" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="17" fill="#f2f6fb">API</text>
+<rect x="690" y="48" width="126" height="46" rx="9" fill="#1b3150" stroke="#3a5679" stroke-width="1.5"/>
+<text x="753.0" y="77" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="17" fill="#f2f6fb">LLM</text>
+<rect x="690" y="156" width="126" height="46" rx="9" fill="#1b3150" stroke="#3a5679" stroke-width="1.5"/>
+<text x="753.0" y="185" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="17" fill="#f2f6fb">Database</text>
+</svg>

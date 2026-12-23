@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 250" width="410" height="250" role="img" aria-label="CodeJamm">
+<title>CodeJamm</title>
+<rect width="410" height="250" rx="14" fill="#12233a"/>
+<rect x="24" y="22" width="362" height="84" rx="9" fill="#1b3150"/>
+<rect x="44" y="41" width="46" height="7" rx="3.5" fill="#ffb454"/>
+<rect x="98" y="41" width="84" height="7" rx="3.5" fill="#f2f6fb"/>
+<rect x="62" y="57" width="34" height="7" rx="3.5" fill="#6fd3c1"/>
+<rect x="104" y="57" width="104" height="7" rx="3.5" fill="#3a5679"/>
+<rect x="62" y="73" width="72" height="7" rx="3.5" fill="#3a5679"/>
+<rect x="142" y="73" width="40" height="7" rx="3.5" fill="#6fd3c1"/>
+<rect x="44" y="89" width="14" height="7" rx="3.5" fill="#f2f6fb"/>
+<circle cx="340" cy="64" r="22" fill="#ffb454"/>
+<path d="M333 53l18 11-18 11z" fill="#1b3150"/>
+<text x="24" y="140" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f2f6fb">CodeJamm</text>
+<text x="24" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#a9bcd3">88 Java programs and an in-browser editor</text>
+<text x="24" y="190" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#a9bcd3">that compiles and runs Java.</text>
+<text x="24" y="226" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" fill="#ffb454">Spring Boot / MySQL / Monaco / Docker</text>
+</svg>
