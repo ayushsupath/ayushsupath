@@ -1,6 +1,6 @@
 <img src="./assets/header.svg" alt="Ayush Supath, full-stack and AI developer" width="100%">
 
-I build web apps and AI-powered tools with React, FastAPI, Node.js and Spring Boot.  
+I build web apps and AI-powered tools with React, FastAPI, Node.js and Spring Boot.
 **Open to Software Engineer, Full Stack and AI Engineering roles (full-time or internship).**
 
 [LinkedIn](https://www.linkedin.com/in/ayushsupath/) &nbsp;·&nbsp; [Portfolio](https://portfolio-rust-eta-76.vercel.app/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/AyushSupath/) &nbsp;·&nbsp; [Email](mailto:ayushsupath1829@gmail.com)
